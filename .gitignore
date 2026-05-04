@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+uploads/
+*.mp3
+*.wav
+*.m4a
+*.aiff
+meeting_notes.pdf
